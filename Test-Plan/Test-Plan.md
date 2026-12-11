@@ -54,7 +54,7 @@ This document describes the approach for manually testing the My Demo App on And
 |---|---|
 | Device | Android Emulator (To be confirmed) |
 | OS | To be confirmed |
-| App version | To be confirmed |
+| App version | 2.7.1 |
 | Host machine | MacBook (Apple M4) |
 | Tools | Android Studio, Jira, GitHub |
 
