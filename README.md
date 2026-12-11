@@ -20,7 +20,7 @@ This repository contains a practical manual testing project for an Android mobil
 |---|---|
 | Application | Sauce Labs My Demo App |
 | Platform | Android |
-| App Version | To be confirmed |
+| App Version | 2.7.1 |
 
 ## 🧪 Test Environment
 
