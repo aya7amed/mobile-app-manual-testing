@@ -104,4 +104,4 @@ Each defect is logged with: ID, title, steps to reproduce, expected and actual r
 
 - Emulator behavior may differ from a real device.
 - Only one device and OS version will be tested initially.
-- Test accounts are provided by the app.
+- Test accounts and credentials will be verified during the initial testing phase.
